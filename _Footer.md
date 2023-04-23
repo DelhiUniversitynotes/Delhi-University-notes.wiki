@@ -1,0 +1,1 @@
+All subjects notes detailed wise
